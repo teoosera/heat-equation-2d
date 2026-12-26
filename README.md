@@ -2,7 +2,7 @@
 
 Finite-volume solver for the heat equation in a square section made of different materials,
 
-$$\rho c\,\frac{\partial T}{\partial t}=\nabla\cdot\left(k\,\nabla T\right),$$
+$$\rho c \frac{\partial T}{\partial t}=\nabla\cdot\left(k \nabla T\right),$$
 
 with fixed temperatures, prescribed heat fluxes or radiation at the walls. It started as an exam
 project for the course *Metodi Computazionali* (Physics, University of Padova, 2024); this is the
